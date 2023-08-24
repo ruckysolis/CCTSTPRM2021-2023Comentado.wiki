@@ -27,7 +27,7 @@ II. PATRÓN. Petróleos Mexicanos y sus empresas productivas subsidiarias legalm
 constituidas o como se les denomine en lo futuro bajo cualquier estructura jurídica, en los ámbitos
 de su competencia respectiva
 
->En el contexto de este Contrato Colectivo de Trabajo (CCT), el término "patrón" se refiere a la entidad empleadora, es decir, a Petróleos Mexicanos (PEMEX) y sus empresas productivas subsidiarias. Estas empresas pueden estar legalmente constituidas bajo cualquier estructura jurídica vigente o futura que permita llevar a cabo sus actividades en el ámbito de su competencia respectiva.
+> En el contexto de este Contrato Colectivo de Trabajo (CCT), el término "patrón" se refiere a la entidad empleadora, es decir, a Petróleos Mexicanos (PEMEX) y sus empresas productivas subsidiarias. Estas empresas pueden estar legalmente constituidas bajo cualquier estructura jurídica vigente o futura que permita llevar a cabo sus actividades en el ámbito de su competencia respectiva.
 
 > Esta definición abarca todas las entidades que conforman el grupo empresarial de PEMEX, incluyendo las subsidiarias y cualquier forma jurídica que puedan adoptar en el futuro para la realización de sus operaciones. El término "patrón" es utilizado en el CCT para referirse a la parte empleadora y contratante, que tiene la responsabilidad de proporcionar trabajo a los empleados y garantizar el cumplimiento de las condiciones laborales establecidas en el contrato.
 
