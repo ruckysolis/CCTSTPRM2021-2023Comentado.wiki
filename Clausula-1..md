@@ -32,3 +32,13 @@ de su competencia respectiva
 > Esta definición abarca todas las entidades que conforman el grupo empresarial de PEMEX, incluyendo las subsidiarias y cualquier forma jurídica que puedan adoptar en el futuro para la realización de sus operaciones. El término "patrón" es utilizado en el CCT para referirse a la parte empleadora y contratante, que tiene la responsabilidad de proporcionar trabajo a los empleados y garantizar el cumplimiento de las condiciones laborales establecidas en el contrato.
 
 > Es importante tener en cuenta que el término "patrón" se utiliza en el CCT de manera amplia para englobar todas las estructuras y entidades relacionadas con la industria petrolera en las que los trabajadores afiliados al sindicato puedan desempeñar sus labores.
+
+SINDICATO. El Sindicato de Trabajadores Petroleros de la República Mexicana
+(STPRM), como sindicato obrero industrial de jurisdicción federal o como en lo futuro se le
+denomine. 
+
+> En el marco de este Contrato Colectivo de Trabajo (CCT), el término "sindicato" se refiere al Sindicato de Trabajadores Petroleros de la República Mexicana (STPRM). Este sindicato es reconocido como un sindicato obrero industrial de jurisdicción federal, con la capacidad de representar a los trabajadores de la industria petrolera en asuntos laborales y de negociación colectiva.
+
+> El STPRM es la organización que actúa como representante de los trabajadores afiliados y tiene la responsabilidad de negociar en su nombre las condiciones laborales y los términos del CCT con el "patrón" (Petróleos Mexicanos y sus empresas productivas subsidiarias). Su función principal es velar por los derechos e intereses de los trabajadores, así como asegurar que se cumplan las disposiciones establecidas en el contrato.
+
+> Cabe señalar que esta definición incluye una mención específica a la jurisdicción federal del sindicato, lo que significa que su ámbito de acción y representación se extiende a nivel nacional, abarcando a los trabajadores de la industria petrolera en todo el territorio de la República Mexicana. Además, se contempla la posibilidad de que en el futuro el sindicato pueda adoptar otra denominación sin que ello afecte su papel como representante de los trabajadores en la negociación y aplicación del CCT.
